@@ -24,8 +24,7 @@ pip install fastapi uvicorn groq chromadb sqlalchemy python-dotenv aiofiles
 ### 2. Environment variables
 Create a `.env` file in the `backend` folder:
 
-    GROQ_API_KEY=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
-
+    GROQ_API_KEY= your_groq_api_key_her
 ### 3. Initialize database
 
     python database.py
